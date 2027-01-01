@@ -811,7 +811,6 @@ function get_dumper_factor(dumper_number, material_type, shovel_name) {
     /*
     CN-01 TO CN-36 FOR COAL=45 FOR OB 32
     C-SERIES & K/D SERIES COAL 40 & OB 27
-    TX SERIES COAL 55 OB 37
     KM & L SERIES FOR COAL=45 FOR OB 32
     CAT SERIES COAL 75 OB 55
     */
@@ -860,8 +859,6 @@ function get_dumper_factor(dumper_number, material_type, shovel_name) {
     } else if (dumper_number.indexOf('K-') > -1
         || dumper_number.indexOf('D-') > -1) {
         df = material_type == 'Coal' ? 40 : 27;
-    } else if (dumper_number.indexOf('TX-') > -1) {
-        df = material_type == 'Coal' ? 55 : 37;
 	} else if (dumper_number.indexOf('B-') > -1) {
         df = material_type == 'Coal' ? 58 : 37;
     } else if (dumper_number.indexOf('CAT-') > -1) {
